@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cuaderno de Herramientas Editables — HyS en Laboratorios Biológicos con IA</title>
+  <meta name="description" content="Descarga gratuita de las 8 plantillas de gestión, 10 instrumentos EVAL y catálogo ERR-IA del libro Inteligencia Artificial en la Gestión de Proyectos de Higiene y Seguridad en Laboratorios Biológicos, de Rodrigo Ernesto Avila Salas." />
+  <style>
+    :root {
+      --verde: #1B4D3E;
+      --verde-medio: #2F6F5E;
+      --verde-claro: #EDF3F1;
+      --ambar: #C88A2E;
+      --ambar-suave: #FBF5EA;
+      --grafito: #1F262A;
+      --gris: #52605C;
+      --papel: #F6F6F2;
+      --blanco: #FFFFFF;
+      --borde: #D4DDD9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+      color: var(--grafito);
+      background: var(--papel);
+      line-height: 1.55;
+    }
+    header {
+      background: var(--verde);
+      color: var(--blanco);
+      border-bottom: 5px solid var(--ambar);
+      padding: 2.2rem 1.25rem 2rem;
+    }
+    .wrap { max-width: 1020px; margin: 0 auto; }
+    .hero { display: grid; grid-template-columns: 1fr auto; gap: 1.8rem; align-items: center; }
+    .kicker {
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #E2B66B;
+      font-weight: 700;
+      margin: 0 0 0.5rem;
+    }
+    header h1 { margin: 0 0 0.6rem; font-size: clamp(1.45rem, 2.8vw, 2.05rem); line-height: 1.2; }
+    .subtitle { margin: 0 0 1rem; color: #DCE8E3; font-size: 0.98rem; max-width: 680px; }
+    .meta-autor { font-size: 0.9rem; color: #E8F1EE; margin: 0 0 1.2rem; }
+    .meta-autor a { color: #F4D399; text-decoration: none; border-bottom: 1px solid rgba(244,211,153,0.45); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+    .thumb {
+      width: 122px;
+      border-radius: 4px;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.35);
+      border: 1px solid rgba(255,255,255,0.2);
+      display: block;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.55rem 0.95rem;
+      border-radius: 5px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      text-decoration: none;
+      transition: opacity 0.15s ease, transform 0.1s ease;
+    }
+    .btn:hover { opacity: 0.9; transform: translateY(-1px); }
+    .btn-primary { background: var(--ambar); color: #161A1C; }
+    .btn-ghost { background: rgba(255,255,255,0.12); color: var(--blanco); border: 1px solid rgba(255,255,255,0.35); }
+    .btn-docx { background: var(--verde); color: var(--blanco); }
+    .btn-pdf { background: var(--verde-claro); color: var(--verde); border: 1px solid var(--borde); }
+
+    main { padding: 1.8rem 1.25rem 3rem; }
+    .notice {
+      background: var(--ambar-suave);
+      border-left: 4px solid var(--ambar);
+      border-top: 1px solid #EAD9BA;
+      border-right: 1px solid #EAD9BA;
+      border-bottom: 1px solid #EAD9BA;
+      border-radius: 4px;
+      padding: 0.9rem 1.1rem;
+      margin-bottom: 1.6rem;
+      font-size: 0.9rem;
+    }
+    .notice strong { color: var(--grafito); }
+    .search-bar {
+      display: flex;
+      gap: 0.75rem;
+      align-items: center;
+      margin-bottom: 1.6rem;
+      flex-wrap: wrap;
+    }
+    .search-bar input {
+      flex: 1 1 280px;
+      padding: 0.65rem 0.9rem;
+      border: 1px solid var(--borde);
+      border-radius: 6px;
+      font-size: 0.95rem;
+      background: var(--blanco);
+    }
+    .nav-pills { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .pill {
+      padding: 0.42rem 0.8rem;
+      border-radius: 99px;
+      background: var(--blanco);
+      border: 1px solid var(--borde);
+      color: var(--verde);
+      font-size: 0.84rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    section { margin-bottom: 2.3rem; }
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      border-bottom: 2px solid var(--verde);
+      padding-bottom: 0.45rem;
+      margin-bottom: 1rem;
+    }
+    .sec-head h2 { margin: 0; font-size: 1.25rem; color: var(--verde); }
+    .sec-pack { font-size: 0.86rem; font-weight: 600; color: var(--verde-medio); text-decoration: none; }
+    .sec-pack:hover { text-decoration: underline; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 0.95rem;
+    }
+    .card {
+      background: var(--blanco);
+      border: 1px solid var(--borde);
+      border-top: 3px solid var(--verde);
+      border-radius: 6px;
+      padding: 0.95rem 1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.65rem;
+    }
+    .card-top { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; }
+    .badge {
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--verde);
+      background: var(--verde-claro);
+      padding: 0.2rem 0.5rem;
+      border-radius: 4px;
+    }
+    .cap-tag { font-size: 0.78rem; color: var(--gris); font-weight: 600; }
+    .card-desc { margin: 0; font-size: 0.88rem; color: #313C39; }
+    .card-actions { display: flex; gap: 0.5rem; margin-top: 0.2rem; }
+    .card-actions .btn { flex: 1; text-align: center; padding: 0.45rem 0.6rem; font-size: 0.82rem; }
+    .card-wide { border-top-color: var(--ambar); }
+    .hidden { display: none !important; }
+    footer {
+      border-top: 1px solid var(--borde);
+      background: var(--blanco);
+      padding: 1.6rem 1.25rem;
+      font-size: 0.82rem;
+      color: var(--gris);
+    }
+    footer p { margin: 0 0 0.55rem; }
+    @media (max-width: 680px) {
+      .hero { grid-template-columns: 1fr; }
+      .thumb { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap hero">
+      <div>
+        <p class="kicker">Material Complementario Gratuito · Versión 1.0 (Diciembre 2026)</p>
+        <h1>Cuaderno de Caja de Herramientas Editables</h1>
+        <p class="subtitle">
+          Complemento práctico del libro <em>Inteligencia Artificial en la Gestión de Proyectos de Higiene y Seguridad en Laboratorios Biológicos</em> — 24 jurisdicciones de la República Argentina.
+        </p>
+        <p class="meta-autor">
+          <strong>Rodrigo Ernesto Avila Salas</strong> · San Fernando del Valle de Catamarca, Argentina ·
+          <a href="https://www.linkedin.com/in/rodrigoavila-hys" target="_blank" rel="noopener">LinkedIn profesional</a>
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="descargas/paquetes/Kit-Completo-BioSegura-v1.0.zip" download>Descargar Kit Completo v1.0 (.zip)</a>
+          <a class="btn btn-ghost" href="descargas/paquetes/Cuaderno-Completo-Herramientas-HyS-v1.0.docx" download>Cuaderno Completo (.docx)</a>
+          <a class="btn btn-ghost" href="descargas/paquetes/Cuaderno-Completo-Herramientas-HyS-v1.0.pdf" target="_blank" rel="noopener">Cuaderno Completo (PDF A4)</a>
+        </div>
+      </div>
+      <img class="thumb" src="assets/portada-mini.jpg" alt="Portada del libro Inteligencia Artificial en la Gestión de Proyectos de Higiene y Seguridad en Laboratorios Biológicos" />
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="notice">
+      <strong>Uso en campo y resguardo legal:</strong> Todas las plantillas se abren y editan en Microsoft Word, LibreOffice Writer o Google Docs.
+      Recordá cumplir siempre la <strong>Ley N° 25.326</strong> (jamás cargues nombres, diagnósticos, alergias ni Historias Clínicas en herramientas externas de IA; la custodia de Historias Clínicas SVCC por 40 años corresponde a Medicina del Trabajo / Empleador, Art. 11 Res. SRT N° 81/2019) y confirmar las verificaciones locales <strong>VJ-01 a VJ-06</strong> en tu jurisdicción.
+    </div>
+
+    <div class="search-bar">
+      <input id="filtro" type="search" placeholder="Filtrar por código, capítulo o tema (ej. EVAL-06, MoC, RACI, residuos, SVCC)..." aria-label="Filtrar herramientas" />
+      <nav class="nav-pills" aria-label="Secciones">
+        <a class="pill" href="#plantillas">8 Plantillas</a>
+        <a class="pill" href="#evaluacion">10 Instrumentos EVAL</a>
+        <a class="pill" href="#auditoria-ia">Catálogo ERR-IA</a>
+      </nav>
+    </div>
+
+    <section id="plantillas">
+      <div class="sec-head">
+        <h2>Sección I — Las 8 Plantillas de Gestión de Proyectos de HyS</h2>
+        <a class="sec-pack" href="descargas/paquetes/Paquete-Plantillas-01-a-08-v1.0.zip" download>Descargar las 8 plantillas (.zip) ↓</a>
+      </div>
+      <div class="grid">
+
+      <article class="card" data-texto="plantilla-01 cap. 3 project charter: objetivos smart, patrocinio institucional, exclusiones y criterios go / no-go.">
+        <div class="card-top">
+          <span class="badge">PLANTILLA-01</span>
+          <span class="cap-tag">Cap. 3</span>
+        </div>
+        <p class="card-desc">Project Charter: objetivos SMART, patrocinio institucional, exclusiones y criterios Go / No-Go.</p>
+        <div class="card-actions">
+          <a class="btn btn-docx" href="descargas/plantillas/PLANTILLA-01-Acta-Constitucion.docx" download>Word (.docx)</a>
+          <a class="btn btn-pdf" href="descargas/plantillas/PLANTILLA-01-Acta-Constitucion.pdf" target="_blank" rel="noopener">PDF A4</a>
+        </div>
+      </article>
+
+      <article class="card" data-texto="plantilla-02 cap. 4 wbs (regla 100 %), red lógica fs/ss+lag, bloqueos hys, presupuesto con reserva hepa y línea base.">
+        <div class="card-top">
+          <span class="badge">PLANTILLA-02</span>
+          <span class="cap-tag">Cap. 4</span>
+        </div>
+        <p class="card-desc">WBS (Regla 100 %), red lógica FS/SS+lag, bloqueos HyS, presupuesto con reserva HEPA y línea base.</p>
+        <div class="card-actions">
+          <a class="btn btn-docx" href="descargas/plantillas/PLANTILLA-02-WBS-Cronograma-Recursos.docx" download>Word (.docx)</a>
+          <a class="btn btn-pdf" href="descargas/plantillas/PLANTILLA-02-WBS-Cronograma-Recursos.pdf" target="_blank" rel="noopener">PDF A4</a>
+        </div>
+      </article>
+
+      <article class="card" data-texto="plantilla-03 cap. 5 matriz integrada bioseguridad/proyecto, regla anti-maquillaje, sello &quot;ar&quot;+qr y circuito de residuos.">
+        <div class="card-top">
+          <span class="badge">PLANTILLA-03</span>
+          <span class="cap-tag">Cap. 5</span>
+        </div>
+        <p class="card-desc">Matriz integrada bioseguridad/proyecto, regla anti-maquillaje, Sello &quot;AR&quot;+QR y circuito de residuos.</p>
+        <div class="card-actions">
+          <a class="btn btn-docx" href="descargas/plantillas/PLANTILLA-03-Matriz-Riesgos-EPP-Residuos.docx" download>Word (.docx)</a>
+          <a class="btn btn-pdf" href="descargas/plantillas/PLANTILLA-03-Matriz-Riesgos-EPP-Residuos.pdf" target="_blank" rel="noopener">PDF A4</a>
+        </div>
+      </article>
+
+      <article class="card" data-texto="plantilla-04 cap. 6 mapa de actores (incl. limpieza tercerizada res. srt 905/15) y raci con una sola a por fila.">
+        <div class="card-top">
+          <span class="badge">PLANTILLA-04</span>
+          <span class="cap-tag">Cap. 6</span>
+        </div>
+        <p class="card-desc">Mapa de actores (incl. limpieza tercerizada Res. SRT 905/15) y RACI con una sola A por fila.</p>
+        <div class="card-actions">
+          <a class="btn btn-docx" href="descargas/plantillas/PLANTILLA-04-Stakeholders-RACI-Capacitacion.docx" download>Word (.docx)</a>
+          <a class="btn btn-pdf" href="descargas/plantillas/PLANTILLA-04-Stakeholders-RACI-Capacitacion.pdf" target="_blank" rel="noopener">PDF A4</a>
+        </div>
+      </article>
+
+      <article class="card" data-texto="plantilla-05 cap. 7 formulario ágil de 1 página con rechazo automático ante alta contención y cierre hys.">
+        <div class="card-top">
+          <span class="badge">PLANTILLA-05</span>
+          <span class="cap-tag">Cap. 7</span>
+        </div>
+        <p class="card-desc">Formulario ágil de 1 página con rechazo automático ante alta contención y cierre HyS.</p>
+        <div class="card-actions">
+          <a class="btn btn-docx" href="descargas/plantillas/PLANTILLA-05-Gestion-Cambios-MoC.docx" download>Word (.docx)</a>
+          <a class="btn btn-pdf" href="descargas/plantillas/PLANTILLA-05-Gestion-Cambios-MoC.pdf" target="_blank" rel="noopener">PDF A4</a>
+        </div>
+      </article>
+
+      <article class="card" data-texto="plantilla-06 cap. 7 directorio local (100/107/911), inventario físico verificado y acta art. 187 dto. 351/79.">
+        <div class="card-top">
+          <span class="badge">PLANTILLA-06</span>
+          <span class="cap-tag">Cap. 7</span>
+        </div>
+        <p class="card-desc">Directorio local (100/107/911), inventario físico verificado y acta Art. 187 Dto. 351/79.</p>
+        <div class="card-actions">
+          <a class="btn btn-docx" href="descargas/plantillas/PLANTILLA-06-Contingencia-y-Simulacro.docx" download>Word (.docx)</a>
+          <a class="btn btn-pdf" href="descargas/plantillas/PLANTILLA-06-Contingencia-y-Simulacro.pdf" target="_blank" rel="noopener">PDF A4</a>
+        </div>
+      </article>
+
+      <article class="card" data-texto="plantilla-07 cap. 8 vigencia protocolos srt, 10 kpis, registro capa y pauta 30/60/90 días sobre acumulado.">
+        <div class="card-top">
+          <span class="badge">PLANTILLA-07</span>
+          <span class="cap-tag">Cap. 8</span>
+        </div>
+        <p class="card-desc">Vigencia protocolos SRT, 10 KPIs, registro CAPA y pauta 30/60/90 días sobre acumulado.</p>
+        <div class="card-actions">
+          <a class="btn btn-docx" href="descargas/plantillas/PLANTILLA-07-KPIs-CAPA-Transferencia.docx" download>Word (.docx)</a>
+          <a class="btn btn-pdf" href="descargas/plantillas/PLANTILLA-07-KPIs-CAPA-Transferencia.pdf" target="_blank" rel="noopener">PDF A4</a>
+        </div>
+      </article>
+
+      <article class="card" data-texto="plantilla-08 cap. 9 acta go/no-go, índice l-01–l-11, acta de traspaso, calendario anual y lecciones no punitivas.">
+        <div class="card-top">
+          <span class="badge">PLANTILLA-08</span>
+          <span class="cap-tag">Cap. 9</span>
+        </div>
+        <p class="card-desc">Acta Go/No-Go, Índice L-01–L-11, Acta de Traspaso, Calendario Anual y lecciones no punitivas.</p>
+        <div class="card-actions">
+          <a class="btn btn-docx" href="descargas/plantillas/PLANTILLA-08-Cierre-Legajo-Traspaso.docx" download>Word (.docx)</a>
+          <a class="btn btn-pdf" href="descargas/plantillas/PLANTILLA-08-Cierre-Legajo-Traspaso.pdf" target="_blank" rel="noopener">PDF A4</a>
+        </div>
+      </article>
+      </div>
+    </section>
+
+    <section id="evaluacion">
+      <div class="sec-head">
+        <h2>Sección II — Los 10 Instrumentos de Evaluación Educativa y Auditoría</h2>
+        <a class="sec-pack" href="descargas/paquetes/Paquete-Evaluacion-01-a-10-v1.0.zip" download>Descargar los 10 instrumentos (.zip) ↓</a>
+      </div>
+      <div class="grid">
+
+      <article class="card" data-texto="eval-01 cap. 1 cotejo de 15 ítems (0–30 pts) con 4 ítems críticos bloqueantes (svcc, csb/autoclave, residuos, emergencias).">
+        <div class="card-top">
+          <span class="badge">EVAL-01</span>
+          <span class="cap-tag">Cap. 1</span>
+        </div>
+        <p class="card-desc">Cotejo de 15 ítems (0–30 pts) con 4 ítems críticos bloqueantes (SVCC, CSB/autoclave, residuos, emergencias).</p>
+        <div class="card-actions">
+          <a class="btn btn-docx" href="descargas/evaluacion/EVAL-01-Cotejo-Madurez-Preventiva.docx" download>Word (.docx)</a>
+          <a class="btn btn-pdf" href="descargas/evaluacion/EVAL-01-Cotejo-Madurez-Preventiva.pdf" target="_blank" rel="noopener">PDF A4</a>
+        </div>
+      </article>
+
+      <article class="card" data-texto="eval-02 cap. 2 rúbrica analítica (0–18 pts) para auditar salidas de ia; veto por 0 en vigencia, rigor hys o ley 25.326.">
+        <div class="card-top">
+          <span class="badge">EVAL-02</span>
+          <span class="cap-tag">Cap. 2</span>
+        </div>
+        <p class="card-desc">Rúbrica analítica (0–18 pts) para auditar salidas de IA; veto por 0 en vigencia, rigor HyS o Ley 25.326.</p>
+        <div class="card-actions">
+          <a class="btn btn-docx" href="descargas/evaluacion/EVAL-02-Rubrica-Auditoria-IA.docx" download>Word (.docx)</a>
+          <a class="btn btn-pdf" href="descargas/evaluacion/EVAL-02-Rubrica-Auditoria-IA.pdf" target="_blank" rel="noopener">PDF A4</a>
+        </div>
+      </article>
+
+      <article class="card" data-texto="eval-03 cap. 3 rúbrica analítica (0–18 pts) de project charter y límites de alcance; veto por 0 en criterios 2, 3 o 5.">
+        <div class="card-top">
+          <span class="badge">EVAL-03</span>
+          <span class="cap-tag">Cap. 3</span>
+        </div>
+        <p class="card-desc">Rúbrica analítica (0–18 pts) de Project Charter y límites de alcance; veto por 0 en criterios 2, 3 o 5.</p>
+        <div class="card-actions">
+          <a class="btn btn-docx" href="descargas/evaluacion/EVAL-03-Rubrica-Acta-Alcance.docx" download>Word (.docx)</a>
+          <a class="btn btn-pdf" href="descargas/evaluacion/EVAL-03-Rubrica-Acta-Alcance.pdf" target="_blank" rel="noopener">PDF A4</a>
+        </div>
+      </article>
+
+      <article class="card" data-texto="eval-04 cap. 4 cotejo de 12 ítems (≥ 20/24) con candados estrictos 2*, 5* y 11* obligatoriamente en 2.">
+        <div class="card-top">
+          <span class="badge">EVAL-04</span>
+          <span class="cap-tag">Cap. 4</span>
+        </div>
+        <p class="card-desc">Cotejo de 12 ítems (≥ 20/24) con candados estrictos 2*, 5* y 11* obligatoriamente en 2.</p>
+        <div class="card-actions">
+          <a class="btn btn-docx" href="descargas/evaluacion/EVAL-04-Cotejo-WBS-Cronograma.docx" download>Word (.docx)</a>
+          <a class="btn btn-pdf" href="descargas/evaluacion/EVAL-04-Cotejo-WBS-Cronograma.pdf" target="_blank" rel="noopener">PDF A4</a>
+        </div>
+      </article>
+
+      <article class="card" data-texto="eval-05 cap. 5 rúbrica analítica (0–18 pts) con veto estricto (≥ 2) en ingeniería/residual, epp sello &quot;ar&quot;+qr y mixtos.">
+        <div class="card-top">
+          <span class="badge">EVAL-05</span>
+          <span class="cap-tag">Cap. 5</span>
+        </div>
+        <p class="card-desc">Rúbrica analítica (0–18 pts) con Veto Estricto (≥ 2) en ingeniería/residual, EPP Sello &quot;AR&quot;+QR y mixtos.</p>
+        <div class="card-actions">
+          <a class="btn btn-docx" href="descargas/evaluacion/EVAL-05-Rubrica-Matriz-Riesgos.docx" download>Word (.docx)</a>
+          <a class="btn btn-pdf" href="descargas/evaluacion/EVAL-05-Rubrica-Matriz-Riesgos.pdf" target="_blank" rel="noopener">PDF A4</a>
+        </div>
+      </article>
+
+      <article class="card" data-texto="eval-06 cap. 6 guía de observación práctica (circuito 3×5) + rúbrica (≥ 78 %, cero 0 global y remediación formativa).">
+        <div class="card-top">
+          <span class="badge">EVAL-06</span>
+          <span class="cap-tag">Cap. 6</span>
+        </div>
+        <p class="card-desc">Guía de observación práctica (circuito 3×5) + rúbrica (≥ 78 %, cero 0 global y remediación formativa).</p>
+        <div class="card-actions">
+          <a class="btn btn-docx" href="descargas/evaluacion/EVAL-06-Observacion-y-Rubrica-Mesada.docx" download>Word (.docx)</a>
+          <a class="btn btn-pdf" href="descargas/evaluacion/EVAL-06-Observacion-y-Rubrica-Mesada.pdf" target="_blank" rel="noopener">PDF A4</a>
+        </div>
+      </article>
+
+      <article class="card" data-texto="eval-07 cap. 7 parte a cotejo físico (≥ 16/20, lavaojos 16–38 °c) + parte b rúbrica de simulacro inocuo (≥ 78 %).">
+        <div class="card-top">
+          <span class="badge">EVAL-07</span>
+          <span class="cap-tag">Cap. 7</span>
+        </div>
+        <p class="card-desc">Parte A cotejo físico (≥ 16/20, lavaojos 16–38 °C) + Parte B rúbrica de simulacro inocuo (≥ 78 %).</p>
+        <div class="card-actions">
+          <a class="btn btn-docx" href="descargas/evaluacion/EVAL-07-Cotejo-Fisico-y-Simulacro.docx" download>Word (.docx)</a>
+          <a class="btn btn-pdf" href="descargas/evaluacion/EVAL-07-Cotejo-Fisico-y-Simulacro.pdf" target="_blank" rel="noopener">PDF A4</a>
+        </div>
+      </article>
+
+      <article class="card" data-texto="eval-08 cap. 8 rúbrica de auditoría iso 19011:2026, protocolos srt, capa sistémica y transferencia 30/60/90 días.">
+        <div class="card-top">
+          <span class="badge">EVAL-08</span>
+          <span class="cap-tag">Cap. 8</span>
+        </div>
+        <p class="card-desc">Rúbrica de auditoría ISO 19011:2026, protocolos SRT, CAPA sistémica y transferencia 30/60/90 días.</p>
+        <div class="card-actions">
+          <a class="btn btn-docx" href="descargas/evaluacion/EVAL-08-Rubrica-Auditoria-CAPA.docx" download>Word (.docx)</a>
+          <a class="btn btn-pdf" href="descargas/evaluacion/EVAL-08-Rubrica-Auditoria-CAPA.pdf" target="_blank" rel="noopener">PDF A4</a>
+        </div>
+      </article>
+
+      <article class="card" data-texto="eval-09 cap. 9 parte a cierre documental (≥ 20/24, 4 candados) + parte b rúbrica holística de doble evaluador.">
+        <div class="card-top">
+          <span class="badge">EVAL-09</span>
+          <span class="cap-tag">Cap. 9</span>
+        </div>
+        <p class="card-desc">Parte A cierre documental (≥ 20/24, 4 candados) + Parte B rúbrica holística de doble evaluador.</p>
+        <div class="card-actions">
+          <a class="btn btn-docx" href="descargas/evaluacion/EVAL-09-Cierre-Documental-y-Holistica.docx" download>Word (.docx)</a>
+          <a class="btn btn-pdf" href="descargas/evaluacion/EVAL-09-Cierre-Documental-y-Holistica.pdf" target="_blank" rel="noopener">PDF A4</a>
+        </div>
+      </article>
+
+      <article class="card" data-texto="eval-10 cap. 10 rúbrica analítica-holística de autoevaluación del caso integrador lab-reg (7 evidencias).">
+        <div class="card-top">
+          <span class="badge">EVAL-10</span>
+          <span class="cap-tag">Cap. 10</span>
+        </div>
+        <p class="card-desc">Rúbrica analítica-holística de autoevaluación del caso integrador LAB-REG (7 evidencias).</p>
+        <div class="card-actions">
+          <a class="btn btn-docx" href="descargas/evaluacion/EVAL-10-Caso-Integrador-LAB-REG.docx" download>Word (.docx)</a>
+          <a class="btn btn-pdf" href="descargas/evaluacion/EVAL-10-Caso-Integrador-LAB-REG.pdf" target="_blank" rel="noopener">PDF A4</a>
+        </div>
+      </article>
+      </div>
+    </section>
+
+    <section id="auditoria-ia">
+      <div class="sec-head">
+        <h2>Sección III — Catálogo de los 8 Patrones Críticos de Fallo de IA</h2>
+      </div>
+      <div class="grid">
+        <article class="card card-wide" data-texto="err-ia-01 err-ia-08 catalogo auditoria ia hitl alucinaciones">
+          <div class="card-top">
+            <span class="badge">ERR-IA-01 a ERR-IA-08</span>
+            <span class="cap-tag">Cap. 1 a Cap. 10</span>
+          </div>
+          <p class="card-desc">Referencia consolidada de los 8 fallos críticos más frecuentes de los modelos de IA en HyS de laboratorios biológicos, sus compuertas HITL y las correcciones verificadas.</p>
+          <div class="card-actions">
+            <a class="btn btn-docx" href="descargas/paquetes/Catalogo-ERR-IA-01-a-08-v1.0.docx" download>Word (.docx)</a>
+            <a class="btn btn-pdf" href="descargas/paquetes/Catalogo-ERR-IA-01-a-08-v1.0.pdf" target="_blank" rel="noopener">PDF A4</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p><strong>© 2026 Rodrigo Ernesto Avila Salas</strong> — San Fernando del Valle de Catamarca, Catamarca, República Argentina. Uso profesional autorizado para aplicación interna en tu laboratorio, cátedra o institución citando la obra.</p>
+      <p><strong>Límite de alcance:</strong> Laboratorios biológicos de riesgo bajo a moderado en las 24 jurisdicciones argentinas. Quedan excluidos los laboratorios de alta contención, la criogenia y todo ejercicio clínico o prescripción médica.</p>
+    </div>
+  </footer>
+
+  <script>
+    const input = document.getElementById('filtro');
+    const cards = Array.from(document.querySelectorAll('.card'));
+    input.addEventListener('input', () => {
+      const q = input.value.trim().toLowerCase();
+      cards.forEach((c) => {
+        const match = !q || c.dataset.texto.includes(q);
+        c.classList.toggle('hidden', !match);
+      });
+    });
+  </script>
+</body>
+</html>
