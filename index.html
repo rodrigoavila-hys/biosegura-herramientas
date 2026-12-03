@@ -154,6 +154,93 @@
     .card-actions .btn { flex: 1; text-align: center; padding: 0.45rem 0.6rem; font-size: 0.82rem; }
     .card-wide { border-top-color: var(--ambar); }
     .hidden { display: none !important; }
+    .pill-libro {
+      background: var(--ambar-suave);
+      border-color: var(--ambar);
+      color: #7A4F0B;
+    }
+    .libro-box {
+      background: var(--blanco);
+      border: 1px solid var(--borde);
+      border-left: 5px solid var(--ambar);
+      border-radius: 8px;
+      padding: 1.35rem 1.4rem;
+      display: grid;
+      grid-template-columns: 145px 1fr;
+      gap: 1.4rem;
+      align-items: start;
+      box-shadow: 0 4px 14px rgba(27, 77, 62, 0.06);
+    }
+    .libro-cover {
+      width: 100%;
+      border-radius: 4px;
+      border: 1px solid var(--borde);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14);
+      display: block;
+    }
+    .libro-kicker {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--ambar);
+      margin: 0 0 0.35rem;
+    }
+    .libro-box h2 {
+      margin: 0 0 0.35rem;
+      font-size: 1.25rem;
+      color: var(--verde);
+      line-height: 1.25;
+    }
+    .libro-lead {
+      margin: 0 0 0.75rem;
+      font-size: 0.92rem;
+      color: #2D3835;
+    }
+    .libro-bullets {
+      margin: 0 0 1rem;
+      padding-left: 1.15rem;
+      font-size: 0.87rem;
+      color: #313C39;
+    }
+    .libro-bullets li { margin-bottom: 0.28rem; }
+    .libro-precio-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.85rem;
+      padding: 0.6rem 0.85rem;
+      background: var(--verde-claro);
+      border-radius: 6px;
+      font-size: 0.88rem;
+    }
+    .libro-precio-tag {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--verde);
+    }
+    .libro-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      align-items: center;
+    }
+    .btn-mp {
+      background: var(--verde);
+      color: var(--blanco);
+    }
+    .btn-tienda {
+      background: var(--blanco);
+      color: var(--verde);
+      border: 1px solid var(--borde);
+    }
+    .libro-nota {
+      margin: 0.75rem 0 0;
+      font-size: 0.8rem;
+      color: var(--gris);
+    }
+    .libro-nota a { color: var(--verde-medio); font-weight: 600; }
     footer {
       border-top: 1px solid var(--borde);
       background: var(--blanco);
@@ -165,6 +252,8 @@
     @media (max-width: 680px) {
       .hero { grid-template-columns: 1fr; }
       .thumb { display: none; }
+      .libro-box { grid-template-columns: 1fr; }
+      .libro-cover { max-width: 150px; }
     }
   </style>
 </head>
@@ -200,11 +289,44 @@
     <div class="search-bar">
       <input id="filtro" type="search" placeholder="Filtrar por código, capítulo o tema (ej. EVAL-06, MoC, RACI, residuos, SVCC)..." aria-label="Filtrar herramientas" />
       <nav class="nav-pills" aria-label="Secciones">
+        <a class="pill pill-libro" href="#libro">Libro Completo (EPUB 3)</a>
         <a class="pill" href="#plantillas">8 Plantillas</a>
         <a class="pill" href="#evaluacion">10 Instrumentos EVAL</a>
         <a class="pill" href="#auditoria-ia">Catálogo ERR-IA</a>
       </nav>
     </div>
+
+    <section id="libro" aria-label="Adquirir el libro completo">
+      <div class="libro-box">
+        <img class="libro-cover" src="assets/portada-mini.jpg" alt="Portada del eBook Inteligencia Artificial en la Gestión de Proyectos de Higiene y Seguridad en Laboratorios Biológicos" />
+        <div>
+          <p class="libro-kicker">Edición Digital EPUB 3 · ISBN 978-631-03-0346-8 · Sin DRM</p>
+          <h2>Conseguí el libro completo y aplicá el método paso a paso</h2>
+          <p class="libro-lead">
+            Este Cuaderno gratuito te da los formularios editables; el libro te da el <strong>criterio técnico, el proyecto resuelto de 24 semanas y los 18 prompts comentados</strong> para evitar alucinaciones normativas y errores de bioseguridad.
+          </p>
+          <ul class="libro-bullets">
+            <li><strong>Caso conductor de 24 semanas resuelto:</strong> WBS, ruta crítica, matriz RACI, matriz de riesgos y KPIs de laboratorio biológico.</li>
+            <li><strong>18 prompts estructurados (<code>PRM-01-01</code> a <code>PRM-10-01</code>):</strong> sin DRM para que puedas copiar y adaptar cada prompt con candados <em>Human-in-the-Loop</em> (HITL).</li>
+            <li><strong>Enfoque normativo federal argentino (24 jurisdicciones):</strong> separación explícita entre normativa nacional vigente, verificaciones jurisdiccionales (<code>VJ-01</code>–<code>VJ-06</code>) y referentes internacionales (OMS LBM4, ISO, PMBOK®).</li>
+          </ul>
+          <div class="libro-precio-row">
+            <span class="libro-precio-tag" id="libro-precio">PVP $20.000 ARS</span>
+            <span>Formato EPUB 3 refluible (compatible con celular, tablet, PC y lectores electrónicos) · Edición impresa prevista para 2027.</span>
+          </div>
+          <div class="libro-cta-row">
+            <a id="cta-mp" class="btn btn-mp" href="https://www.linkedin.com/in/rodrigoavila-hys" target="_blank" rel="noopener">Solicitar compra directa (Mercado Pago)</a>
+            <a id="cta-bajalibros" class="btn btn-tienda hidden" href="#" target="_blank" rel="noopener">Ver en Bajalibros</a>
+            <a id="cta-googleplay" class="btn btn-tienda hidden" href="#" target="_blank" rel="noopener">Google Play Libros</a>
+            <a id="cta-kobo" class="btn btn-tienda hidden" href="#" target="_blank" rel="noopener">Kobo</a>
+            <a id="cta-b2b" class="btn btn-tienda" href="https://www.linkedin.com/in/rodrigoavila-hys" target="_blank" rel="noopener">Packs institucionales / B2B</a>
+          </div>
+          <p class="libro-nota" id="libro-entrega-nota">
+            ¿Sos consultora de HyS, laboratorio o cátedra universitaria? Escribime por <a href="https://www.linkedin.com/in/rodrigoavila-hys" target="_blank" rel="noopener">LinkedIn</a> para licencias múltiples o capacitaciones.
+          </p>
+        </div>
+      </div>
+    </section>
 
     <section id="plantillas">
       <div class="sec-head">
@@ -468,6 +590,43 @@
   </footer>
 
   <script>
+    // Configuración de enlaces comerciales: pegá cada URL entre comillas cuando esté activa.
+    const LINKS_COMERCIALES = {
+      mercadoPago: '', // Ej.: 'https://mpago.la/...'
+      precioTexto: 'PVP $20.000 ARS',
+      mercadoPagoTexto: 'Comprar EPUB 3 con Mercado Pago',
+      bajalibros: '',
+      googlePlay: '',
+      kobo: '',
+    };
+
+    const precioEl = document.getElementById('libro-precio');
+    if (precioEl && LINKS_COMERCIALES.precioTexto) {
+      precioEl.textContent = LINKS_COMERCIALES.precioTexto;
+    }
+
+    const mpBtn = document.getElementById('cta-mp');
+    const entregaNota = document.getElementById('libro-entrega-nota');
+    if (mpBtn && LINKS_COMERCIALES.mercadoPago) {
+      mpBtn.href = LINKS_COMERCIALES.mercadoPago;
+      mpBtn.textContent = LINKS_COMERCIALES.mercadoPagoTexto;
+      if (entregaNota) {
+        entregaNota.innerHTML = '<strong>Entrega directa:</strong> tras acreditar el pago en Mercado Pago, enviamos el archivo EPUB 3 definitivo a tu email dentro de las 24 hs. ¿Consultora, laboratorio o cátedra? <a href="https://www.linkedin.com/in/rodrigoavila-hys" target="_blank" rel="noopener">Consultá por packs B2B</a>.';
+      }
+    }
+
+    [
+      ['cta-bajalibros', LINKS_COMERCIALES.bajalibros],
+      ['cta-googleplay', LINKS_COMERCIALES.googlePlay],
+      ['cta-kobo', LINKS_COMERCIALES.kobo],
+    ].forEach(([id, url]) => {
+      const el = document.getElementById(id);
+      if (el && url) {
+        el.href = url;
+        el.classList.remove('hidden');
+      }
+    });
+
     const input = document.getElementById('filtro');
     const cards = Array.from(document.querySelectorAll('.card'));
     input.addEventListener('input', () => {
